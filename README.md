@@ -1,0 +1,16 @@
+"# Image Processing Projects" 
+"Bu depo temel g”rnt iŸleme teknikleri ile ilgili ‡alŸmalarm ve uygulama ”rneklerini i‡erir." 
+ 
+"## ˜‡erik" 
+"- Kenar tespiti, bulanklaŸtrma" 
+"- Histogram analizleri" 
+"- Segmentasyon ve eŸikleme" 
+"- Tbbi g”rnt ”rnekleri (kemik, femur vs.)" 
+"- €eŸitli g”rntler zerinde deneysel notebook ‡alŸmalar" 
+ 
+"## Kullanlan Teknolojiler" 
+"- Python" 
+"- OpenCV" 
+"- NumPy" 
+"- Matplotlib" 
+"- Jupyter Notebook" 
